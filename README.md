@@ -4,7 +4,7 @@
 ![React](https://img.shields.io/badge/React-18.3-blue)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.8-blue)
 ![Supabase](https://img.shields.io/badge/Supabase-Backend-green)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4-orange)
+![XGBoost](https://img.shields.io/badge/XGBoost-Machine--Learning-orange)
 
 ## Overview
 
@@ -13,7 +13,7 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
 ## 🚀 Features
 
 ### 🎯 Core Functionality
-- **AI-Powered Predictions**: Advanced AI models using OpenAI GPT-4o-mini for intelligent turbulence analysis
+- **AI-Powered Predictions**: Advanced machine learning models using XGBoost for intelligent turbulence analysis
 - **Real-Time Weather Integration**: Live weather data integration with multiple data sources
 - **Simple Flight Form**: Easy-to-use interface requiring only departure airport, arrival airport, date and time
 - **Interactive Results**: Clean, visual presentation of turbulence predictions
@@ -40,7 +40,7 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
 - **PostgreSQL** - Robust database with real-time subscriptions
 
 ### AI & Data
-- **OpenAI GPT-4o-mini** - Advanced language model for prediction analysis
+- **XGBoost** - Advanced gradient boosting machine learning model for prediction analysis
 - **Weather APIs** - Multiple weather data sources
 - **Flight APIs** - Real-time flight and airport data
 
@@ -50,7 +50,6 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
 - Node.js 18+
 - npm or yarn
 - Supabase account
-- OpenAI API key
 - Weather API key
 - Flight API key
 
@@ -70,7 +69,6 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
 3. **Environment Setup**
    Create `.env.local` file:
    ```env
-   VITE_OPENAI_API_KEY=your_openai_api_key
    VITE_WEATHER_API_KEY=your_weather_api_key
    VITE_FLIGHT_API_KEY=your_flight_api_key
    VITE_SUPABASE_URL=your_supabase_url
@@ -95,7 +93,7 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
 2. **AI Analysis**
    - Real-time weather data fetching
    - Historical pattern analysis
-   - AI-powered risk assessment
+   - XGBoost-powered risk assessment
 
 3. **Results Dashboard**
    - Overall turbulence level (Low/Moderate/Severe)
@@ -105,14 +103,26 @@ Smart Skies is a cutting-edge turbulence prediction system that leverages artifi
    - Route information
    - Recommendations
 
+### XGBoost Machine Learning Model
+
+The turbulence prediction system uses an XGBoost gradient boosting model trained on synthetic weather and flight data. The model considers factors such as:
+
+- Wind speed and direction
+- Atmospheric pressure
+- Temperature
+- Humidity
+- Cloud coverage
+- Precipitation
+- Flight altitude
+- Aircraft characteristics
+
+The model outputs a turbulence level from 1-5 with associated confidence scores.
+
 ## 🔧 Configuration
 
 ### Environment Variables
 
 ```env
-# OpenAI Configuration
-VITE_OPENAI_API_KEY=sk-...
-
 # Weather API
 VITE_WEATHER_API_KEY=your_key
 

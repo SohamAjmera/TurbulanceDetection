@@ -1,0 +1,15 @@
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model files (should be generated during deployment)
+*.pkl
+
+# Logs
+*.log
+
+# Virtual environments
+venv/
+env/
